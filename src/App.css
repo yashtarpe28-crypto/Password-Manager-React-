@@ -1,0 +1,232 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.green {
+  background-color: #10b981;
+}
+.yellow {
+  background-color: #f97316;
+}
+.light-green {
+  background-color: #14b8a6;
+}
+red {
+  background-color: #b91c1c;
+}
+.orange-yellow {
+  background-color: #f59e0b;
+}
+.blue-dark {
+  background-color: darkblue;
+}
+.main-container {
+  background-color: #9ba9eb;
+  height: 100%;
+  width: 100%;
+  padding-left: 60px;
+}
+.app-logo {
+  height: 40px;
+  width: 100px;
+  margin-top: 50px;
+}
+.adding-password-container {
+  margin-top: 20px;
+  background-color: #5763a5;
+  width: 80vh;
+  border-radius: 4px;
+  padding: 14px;
+  display: flex;
+  margin-right: 40px;
+}
+.form-container {
+  background-color: #454f84;
+  padding: 12px;
+  width: 50vh;
+  border-radius: 8px;
+  padding-left: 16px;
+}
+.heading-password {
+  color: #ffffff;
+  font-size: 20px;
+  font-family: 'roboto';
+}
+.input-user-container {
+  background-color: #ffffff;
+  height: 30px;
+  width: 270px;
+  border-radius: 4px;
+  display: flex;
+  margin-bottom: 20px;
+}
+.website-input {
+  outline: none;
+  height: 30px;
+  width: 270px;
+  background-color: #ffffff;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+  padding: 6px;
+  border: none;
+  border-left: 1px solid #94a3b8;
+  font-size: 12px;
+  font-family: 'roboto';
+}
+.input-img {
+  margin-top: 6px;
+  margin-left: 4px;
+  margin-right: 6px;
+  height: 15px;
+  width: 15px;
+}
+.button-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  margin-right: 5px;
+}
+.button {
+  border-width: 0px;
+  color: #ffffff;
+  font-family: 'roboto';
+  font-size: 12px;
+  background-color: #0b69ff;
+  padding: 8px;
+  width: 70px;
+  border-radius: 6px;
+}
+
+.password-manager-img {
+  height: 250px;
+  width: 250px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.your-password-container {
+  margin-top: 40px;
+  background-color: #5763a5;
+  width: 80vh;
+  border-radius: 4px;
+  padding: 14px;
+  padding-left: 20px;
+  flex-wrap: wrap;
+}
+.description-your-password {
+  color: #ffffff;
+  font-family: 'roboto';
+  font-size: 14px;
+}
+.list-count {
+  background-color: #7683cb;
+  font-size: 14px;
+  font-family: 'roboto';
+  color: #ffffff;
+  padding: 4px;
+  border-radius: 5px;
+}
+.input-user-container-search {
+  background-color: #ffffff;
+  height: 30px;
+  width: 170px;
+  border-radius: 4px;
+  display: flex;
+  margin-bottom: 20px;
+  margin-top: 15px;
+}
+.website-input-search {
+  outline: none;
+  height: 30px;
+  width: 230px;
+  background-color: #ffffff;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+  padding: 6px;
+  border: none;
+  border-left: 1px solid #94a3b8;
+  font-size: 12px;
+  font-family: 'roboto';
+}
+.top-your-password-container {
+  display: flex;
+  justify-content: space-between;
+}
+.line {
+  color: #b6c3ca;
+  border: 2px solid #b6c3ca;
+}
+.checkbox {
+  margin-top: 20px;
+  font-size: 50px;
+}
+.show-password {
+  font-size: 12px;
+  font-family: 'roboto';
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+.show-password-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+.container {
+  border: 1px solid #b6c3ca;
+  padding: 12px;
+  width: 200px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-around;
+  margin: auto;
+}
+
+.upper-value-change {
+  border-radius: 100px;
+  font-size: 14px;
+  font-family: 'roboto';
+  color: #ffffff;
+  padding: 10px;
+  margin-right: 6px;
+}
+.user-text {
+  color: #ffffff;
+  font-size: 12px;
+  font-family: 'roboto';
+}
+.empty-string {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.star {
+  height: 20px;
+  width: 70px;
+}
+.button-delete {
+  background: none;
+  border: none;
+}
+.delete-img {
+  height: 20px;
+  width: 20px;
+  margin-top: 26px;
+}
+.lists {
+  list-style-type: none;
+  margin-bottom: 20px;
+  margin-right: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
